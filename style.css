@@ -120,11 +120,16 @@ footer{
     padding: 60px 80px;
 }
 
+.footer-kolonner{
+    display:flex;
+    gap: 80px;
+}
 .footer-overskrift{
-    font-size: 1.1rem;
+    font-size: 1.5rem;
     font-weight: 700;
     margin-top: 30px;
     margin-bottom: 20px;
+    color:var(--text-color);
 }
 
 .footer-links{
@@ -189,6 +194,15 @@ footer{
     gap: 10px;
 }
 
+.farve-knap{
+    background-color: transparent;
+    border: 1px solid var(--text-color);
+    color: var(--text-color);
+    font-family: inherit;
+    border-radius: 20px;
+    padding: 10px;
+}
+
 #farve-billede{
     width: 300px;
     display:block;
@@ -235,6 +249,16 @@ footer{
 .fordele{
     list-style:none;
     padding:0;
+}
+
+h2{
+    font-size:clamp (2rem, 3rem);
+    text-align:center;
+}
+section{
+    max-width:1100px;
+    margin: 120px auto;
+    padding: 24px;
 }
 @media (max-width: 768px){
    .hero{
