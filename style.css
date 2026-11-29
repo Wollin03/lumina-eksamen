@@ -46,7 +46,7 @@ header{
 }
 
 .knap-primaer{
-    background-color: #E48D35;
+    background-color: var(--accent);
     color: var(--background);
 }
 
@@ -118,8 +118,6 @@ z-index:1;
 }
 footer{
     background-color: var(--background);
-    display: flex;
-    gap: 80px;
     padding: 60px 80px;
 }
 
@@ -148,7 +146,7 @@ footer{
     text-decoration: none;
     color: var(--text-color);
     font-size: 1.1rem;
-    font-family: 'Montserrat' sans-serif;
+    font-family: 'Montserrat', sans-serif;
 }
 
 .stemning-billeder{
@@ -172,16 +170,13 @@ footer{
     aspect-ratio:3/2;
 }
 
-#stemning{
-    max-width:1000px;
-    margin: n
-}
-
 .funktioner-liste{
     display:grid;
-    grid-template-columns: 1fr 1fr 1fr 1fr;
+    grid-template-columns: 1fr;
     list-style:none;
-    padding:0px;
+    gap: 180px;
+    padding:0;
+    font-size: 1.6rem;
 }
 
 .led-prik{
@@ -221,6 +216,11 @@ footer{
 .groen:hover{
     background-color: var(--groen);
 
+}
+
+.led-prik.taendt{
+    background-color:var(--accent);
+    box-shadow: 0 0 12px var(--accent);
 }
 
 #farve-billede{
@@ -274,12 +274,12 @@ footer{
 }
 
 h2{
-    font-size:clamp (2rem, 3rem);
+    font-size:clamp(2rem, 4vw, 3rem);
     text-align:center;
 }
 section{
     max-width:1100px;
-    margin: 120px auto;
+    margin: 60px auto;
     padding: 24px;
 }
 @media (max-width: 768px){

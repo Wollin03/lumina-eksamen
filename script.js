@@ -15,3 +15,18 @@ terrakottaKnap.addEventListener("click", function(){
 groenKnap.addEventListener("click", function(){
   farveBillede.src ="images/groen-lumina.png";
 });
+
+
+const observer = new IntersectionObserver(function(entries){
+  entries.forEach(function(entry){
+    if(entry.isIntersecting){
+      entry.target.querySelector(".led-prik").classList.add("taendt");
+    }
+  })
+}, { rootMargin: "0px 0px -40% 0px"});
+
+
+const funktionerListe = document.querySelectorAll(".funktioner-liste li"); 
+funktionerListe.forEach(function(funktion){
+  observer.observe(funktion);
+});
