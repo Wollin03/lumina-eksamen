@@ -281,6 +281,14 @@ section{
     max-width:1100px;
     margin: 60px auto;
     padding: 24px;
+    opacity: 0%;
+    transform: translateY(40px);
+    transition: opacity 0.8s, transform 0.8s;
+}
+
+section.synlig{
+    opacity: 100%;
+    transform: translateY(0px);
 }
 @media (max-width: 768px){
    .hero{
@@ -289,4 +297,12 @@ section{
    #hero-video{
     object-position:75%;
    }
+}
+
+@media (prefers-reduced-motion:reduce){
+    section{
+        opacity:1;
+        transform:none;
+        transition:none;
+    }
 }

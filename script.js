@@ -30,3 +30,18 @@ const funktionerListe = document.querySelectorAll(".funktioner-liste li");
 funktionerListe.forEach(function(funktion){
   observer.observe(funktion);
 });
+
+
+const sektioner = document.querySelectorAll("section");
+
+const sektionObserver = new IntersectionObserver(function(entries){
+  entries.forEach(function(entry){
+    if (entry.isIntersecting){
+    entry.target.classList.add("synlig");
+  }
+});
+}, {threshold: 0.15});
+
+sektioner.forEach(function(sektion){
+  sektionObserver.observe(sektion);
+});
