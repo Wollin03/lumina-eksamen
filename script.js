@@ -1,21 +1,17 @@
-document.addEventListener("DOMContentLoaded", () => {
-    const heroVideo = document.getElementById("hero-video");
-    if (heroVideo) {
-        heroVideo.playbackRate =0.60;
-}
+const farveBillede = document.getElementById("farve-billede");
+
+const cremeKnap = document.querySelector(".creme");
+const terrakottaKnap = document.querySelector(".terrakotta");
+const groenKnap = document.querySelector(".groen");
+
+cremeKnap.addEventListener("click", function(){
+  farveBillede.src ="images/creme-lumina.png";
 });
 
-const farvePrikker = document.querySelectorAll('.farve-prik');
-const farveHotspots = document.querySelectorAll('.farve-hotspot');
+terrakottaKnap.addEventListener("click", function(){
+  farveBillede.src ="images/terrakotta-lumina.png";
+});
 
-farvePrikker.forEach(prik => {
-  prik.addEventListener('click', () => {
-    const valgtFarve = prik.dataset.farve;
-
-    farvePrikker.forEach(p => p.classList.remove('aktiv'));
-    farveHotspots.forEach(h => h.classList.remove('aktiv'));
-
-    prik.classList.add('aktiv');
-    document.querySelector(`.farve-hotspot-${valgtFarve}`).classList.add('aktiv');
-  });
+groenKnap.addEventListener("click", function(){
+  farveBillede.src ="images/groen-lumina.png";
 });

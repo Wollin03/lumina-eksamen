@@ -12,6 +12,9 @@ scroll-behavior: smooth;
     --accent-soft:#CD7965;       /* blød accent - koral-rosa*/
     --text-color:#F3E6D3;        /* creme tekst*/
     --headline-color:#F3E6D3;    /* creme overskrifter*/
+    --terrakotta: #A4502E;       /* terrakotta farve til produkt*/
+    --creme: #E6d3b3;            /* creme farve til produkt*/
+    --groen: #4f5a3a;            /* groen farve til produkt*/
 }
 
 body{
@@ -201,11 +204,30 @@ footer{
     font-family: inherit;
     border-radius: 20px;
     padding: 10px;
+    transition: background-color 0.40s;
+    width: 130px;
+
+}
+
+.terrakotta:hover{
+    background-color: var(--terrakotta);
+}
+
+.creme:hover{
+    background-color: var(--creme);
+    color: var(--background);
+}
+
+.groen:hover{
+    background-color: var(--groen);
+
 }
 
 #farve-billede{
     width: 300px;
     display:block;
+    height: 700px;
+    object-fit:contain;
 }
 
 #farver{
