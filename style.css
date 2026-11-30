@@ -17,6 +17,7 @@ scroll-behavior: smooth;
     --groen: #4f5a3a;            /* groen farve til produkt*/
 }
 
+/* * { outline: 1px solid red; } */
 body{
 background-color: var(--background);
 color:var(--text-color);
@@ -35,6 +36,11 @@ header{
     top:0px;
     width:100%;
     z-index:3;
+    display:flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 16px 40px;
+    box-sizing:border-box;
 }
 .knap{
     font-weight: 600;
@@ -294,8 +300,41 @@ section.synlig{
    .hero{
     height: 100vh;
    }
+   .hero-knapper{
+    gap:12px;
+   }
+   .hero-tekst{
+    left: 24px;
+    right: 24px;
+   }
    #hero-video{
     object-position:75%;
+   }
+   .stemning-billeder{
+    grid-template-columns: 1fr 1fr;
+   }
+   .stemning-billeder img:first-child{
+    grid-column: span 2;
+    grid-row:auto;
+   }
+   #farver{
+    flex-direction:column;
+   }
+   #home-dock{
+    flex-direction:column;
+   }
+   #home-dock img{
+    max-width:100%;
+   }
+   .anmeldelse-liste{
+    grid-template-columns: 1fr;
+   }
+   .farve-knap{
+    width:auto;
+    flex:1;
+   }
+   footer{
+    padding:40px 40px;
    }
 }
 
