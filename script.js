@@ -1,19 +1,28 @@
 const farveBillede = document.getElementById("farve-billede");
 
+const farverSektion = document.getElementById("farver");
+
+
 const cremeKnap = document.querySelector(".creme");
 const terrakottaKnap = document.querySelector(".terrakotta");
 const groenKnap = document.querySelector(".groen");
 
+
 cremeKnap.addEventListener("click", function(){
-  farveBillede.src ="images/creme-lumina.png";
+  farveBillede.src ="images/rigtig-creme.png";
+  farverSektion.classList.remove("groen-valgt");
+  farverSektion.classList.add("creme-valgt");
 });
 
 terrakottaKnap.addEventListener("click", function(){
-  farveBillede.src ="images/terrakotta-lumina.png";
+  farveBillede.src ="images/rigtig-terrakotta.png";
+  farverSektion.classList.remove("creme-valgt", "groen-valgt");
 });
 
 groenKnap.addEventListener("click", function(){
-  farveBillede.src ="images/groen-lumina.png";
+  farveBillede.src ="images/rigtig-groen.png";
+  farverSektion.classList.add("groen-valgt");
+  farverSektion.classList.remove("creme-valgt");
 });
 
 

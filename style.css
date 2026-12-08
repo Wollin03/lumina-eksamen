@@ -123,7 +123,7 @@ z-index:1;
     gap:50px;
 }
 footer{
-    background-color: var(--background);
+    background-color: var(--secondary);
     padding: 60px 80px;
 }
 
@@ -169,6 +169,14 @@ footer{
     display:block;
 }
 
+.overoverskrift{
+    font-size: 1.2rem;
+    text-transform: uppercase;
+    letter-spacing: 7px;
+    color: var(--accent);
+    display:block;
+    text-align: center;
+}
 .stemning-billeder img:first-child{
     grid-row:span 2;
 }
@@ -196,6 +204,10 @@ footer{
 .farve-knapper{
     display:flex;
     gap: 10px;
+}
+
+.farve-tekst{
+    transform: translateX(120px);
 }
 
 .farve-knap{
@@ -234,6 +246,8 @@ footer{
     display:block;
     height: 700px;
     object-fit:contain;
+    mask-image: radial-gradient(ellipse closest-side, black 55%, transparent 75%);
+    mix-blend-mode: ligten;
 }
 
 #farver{
@@ -241,7 +255,23 @@ footer{
     align-items: center;
     justify-content: center;
     gap: 16px;
+    position: relative;
 }
+
+#farver::before{
+    content: "";
+    position: absolute;
+    top: -14%;
+    left: -100px;
+    width: 80%;
+    height: 100%;
+    z-index: -1;
+    opacity: 0.55;
+    background: url("images/sol-terrakotta.svg") no-repeat center bottom / contain;
+}
+
+#farver.creme-valgt::before{ background-image: url("images/sol-creme.svg"); }
+#farver.groen-valgt::before{ background-image: url("images/sol-groen.svg"); }
 
 #home-dock{
     display:flex;
@@ -296,6 +326,26 @@ section.synlig{
     opacity: 100%;
     transform: translateY(0px);
 }
+
+.solstriber{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap:6px;
+    margin:80px 0;
+}
+
+.solstriber span{
+    display: block;
+    background-color: var(--accent);
+    border-radius: 100px;
+}
+
+.solstriber span:nth-child(1){width:220px; height:8px;}
+.solstriber span:nth-child(2){width:180px; height:6px;}
+.solstriber span:nth-child(3){width:130px; height:4px;}
+.solstriber span:nth-child(4){width:80px; height:2px;}
+
 @media (max-width: 768px){
    .hero{
     height: 100vh;
@@ -332,6 +382,9 @@ section.synlig{
    .farve-knap{
     width:auto;
     flex:1;
+   }
+   .farve-tekst{
+    transform:none;
    }
    footer{
     padding:40px 40px;
