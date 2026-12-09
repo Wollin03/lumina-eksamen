@@ -76,6 +76,23 @@ header{
     height:auto;
 }
 
+.header-venstre{
+    display:flex;
+    align-items: center;
+    gap:20px;
+}
+
+.bedoemmelse{
+    color:var(--accent);
+    letter-spacing: 2px;
+}
+
+.bedoemmelse span{
+    color:var(--text-color);
+    font-size:0.85rem;
+    letter-spacing: 0;
+    margin-left: 6px;
+}
 .hero{
     position:relative;
 }
@@ -130,7 +147,11 @@ footer{
 .footer-kolonner{
     display:flex;
     gap: 80px;
+    max-width: 1100px;
+    margin:0 auto;
+    justify-content: space-between;
 }
+
 .footer-overskrift{
     font-size: 1.5rem;
     font-weight: 700;
@@ -148,6 +169,10 @@ footer{
     gap: 18px;
 }
 
+.footer-logo{
+    width: 100px;
+}
+
 .footer-links a{
     text-decoration: none;
     color: var(--text-color);
@@ -155,6 +180,18 @@ footer{
     font-family: 'Montserrat', sans-serif;
 }
 
+.footer-tekst{
+    opacity: 0.7;
+}
+
+.footer-bund{
+    max-width: 1100px;
+    margin: 40px auto 0;
+    padding-top: 20px;
+    border-top: 1px solid rgba(243, 230, 211, 0.2);
+    font-size: 0.85rem;
+    opacity: 0.6;
+}
 .stemning-billeder{
     display: grid;
     grid-template-columns: 2fr 1fr;
@@ -189,10 +226,30 @@ footer{
     grid-template-columns: 1fr;
     list-style:none;
     gap: 180px;
+    margin:0;
     padding:0;
     font-size: 1.6rem;
 }
 
+.farve-bio{
+    color:var(--accent);
+    margin-bottom: 80px;
+    text-transform: uppercase;
+}
+
+.funktioner-indhold{
+    display:grid;
+    grid-template-columns: 1fr 1.4fr;
+    gap:60px;
+    align-items: start;
+    position:relative;
+}
+
+.funktioner-billede{
+    width:100%;
+    max-width:800px;
+    margin: 0 auto;
+}
 .led-prik{
     display:block;
     width:14px;
@@ -207,7 +264,11 @@ footer{
 }
 
 .farve-tekst{
-    transform: translateX(120px);
+    transform: translate(120px, -60px);
+}
+
+.farve-tekst h2{
+    margin-bottom: 10px;
 }
 
 .farve-knap{
@@ -262,7 +323,7 @@ footer{
     content: "";
     position: absolute;
     top: -14%;
-    left: -100px;
+    left: -150px;
     width: 80%;
     height: 100%;
     z-index: -1;
@@ -273,17 +334,34 @@ footer{
 #farver.creme-valgt::before{ background-image: url("images/sol-creme.svg"); }
 #farver.groen-valgt::before{ background-image: url("images/sol-groen.svg"); }
 
-#home-dock{
-    display:flex;
-    align-items:center;
-    justify-content:center;
-    gap:16px;
+#home-dock h2{
+    text-align: left;
 }
 
-#home-dock img{
-    max-width: 500px;
+.dock-indhold{
+    display: flex;
+    align-items: center;
+    gap: 40px;
 }
 
+.dock-tekst{
+    flex:1;
+    letter-spacing: 1px;
+    line-height: 1.5;
+}
+
+.dock-indhold img{
+    flex: 1.8;
+    width: 100%;
+    max-width: 650px;
+    display:block;
+}
+
+.dock-fordele{
+    color: var(--accent);
+    padding-left: 18px;
+    margin-top: 40px;
+}
 .anmeldelse-liste{
     display:grid;
     gap: 20px;
@@ -291,7 +369,7 @@ footer{
 }
 
 .anmeldelser{
-    background-color:#3a2a21;
+    background-color:var(--secondary);
     padding: 20px;
     border-radius: 20px;
 }
@@ -370,11 +448,8 @@ section.synlig{
    #farver{
     flex-direction:column;
    }
-   #home-dock{
+   .dock-indhold{
     flex-direction:column;
-   }
-   #home-dock img{
-    max-width:100%;
    }
    .anmeldelse-liste{
     grid-template-columns: 1fr;
@@ -386,8 +461,15 @@ section.synlig{
    .farve-tekst{
     transform:none;
    }
+   .funktioner-indhold::before{
+    display:none;
+   }
    footer{
     padding:40px 40px;
+   }
+   .footer-kolonner{
+    flex-direction: column;
+    gap: 30px;
    }
 }
 

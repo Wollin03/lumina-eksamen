@@ -16,9 +16,13 @@
 <!--Siden starter her-->
 <header>
 
+<div class="header-venstre">
 <a href="#" class="logo">
     <img src="images/LUMINA-logo.svg" alt="logo billede">
 </a>
+ <span class="bedoemmelse">★★★★★ <span>4,8 · 230 anmeldelser</span></span>
+</div>
+
 <a href="#koeb" class="knap knap-primaer">Køb LUMINA One</a>
 </header>
 
@@ -50,7 +54,8 @@
 <section id="funktioner">
     <h2>Funktioner</h2>
 
-<ul class="funktioner-liste">
+<div class="funktioner-indhold">
+    <ul class="funktioner-liste">
     <li>
         <span class="led-prik"></span>
         <h3>20 timers batteri</h3>
@@ -74,14 +79,18 @@
         <h3>Blend playlister</h3>
         <p>Hver en musiksmag</p>
     </li>
-</ul>
+    </ul>
+    
+    <img class="funktioner-billede" src="images/rigtig-terrakotta.png" alt="LUMINA One set forfra med tændt lys">
+</div>
 </section>
 
 <section id="farver">
 <img id="farve-billede" src="images/rigtig-terrakotta.png" alt="Vælg din farve, terrakotta, creme eller grøn">
 
 <div class="farve-tekst">
-      <h2>Vælg din farve</h2>
+      <h2>Find din farve</h2>
+      <p class="farve-bio">Tre nuancer, inspireret af solnedgang, sand og skov.</p>
 <div class="farve-knapper">
     <button class="farve-knap terrakotta">Terrakotta</button>
     <button class="farve-knap creme">Creme</button>
@@ -91,12 +100,26 @@
 </section>
 
 <section id="home-dock">
-<img src="images/home-dock-hero-billede.png" alt="Billede af vores Home Dock">
-<div class="dock-tekst">
     <h2>Home Dock</h2>
-    <p>Nyd vores ambience lys og lyd i vores Home Dock</p>
+
+    <div class="dock-indhold">
+        <div class="dock-tekst">
+            <p>Sæt LUMINA One i docken, og lad den gøre resten.</p>
+            <p>Den forbinder automatisk, lader op uden ledninger og forvandler din højtaler til en varm bordlampe.</p>
+            <p>Et sidebord i valnød, der passer ind i selv den mindste lejlighed.</p>
+
+            <ul class="dock-fordele"
+            <li>Forbinder automatisk via Bluetooth</li>
+            <li>Trådløs opladning, mens den lyser</li>
+            <li>Fyldigere lyd fra højtaleren i foden</li>
+        </ul>
+        </div>
+
+  
+<img src="images/home-dock.png" alt="Billede af vores Home Dock">
 </div>
 </section>
+
 
 <section id="anmeldelser">
     <h2>Anmeldelser</h2>
@@ -104,15 +127,15 @@
 <div class="anmeldelse-liste">
     <article class="anmeldelser">
         <h3>Emma, 23</h3>
-        <p>"Den er så perfekt til vores fredagsbar" - Emma, 23</p>
+        <p>"Den er så perfekt til vores fredagsbar! Alle kan være med."</p>
     </article>
     <article class="anmeldelser">
         <h3>Maja, 25</h3>
-        <p>"Den mest æstetiske højtaler jeg nogensinde har haft" - Maja, 25</p>
+        <p>"Den mest æstetiske højtaler jeg nogensinde har haft."</p>
     </article>
     <article class="anmeldelser">
         <h3>Ida, 22</h3>
-        <p>"Det er mega fedt at man kan blende playlist med sine venner, så hører vi alle noget som alle kan lide!" - Ida, 22</p>
+        <p>"Det er mega fedt at man kan blende playlist med sine venner, så hører vi alle noget som alle kan lide!"</p>
     </article>
 </div>
 </section>
@@ -139,10 +162,15 @@
     <span></span>
     <span></span>
 </div>
+
 <footer>
     <div class="footer-kolonner">
+        <div class="footer-kolonne">
+            <img src="images/LUMINA-logo.svg" alt="LUMINA logo" class="footer-logo">
+            <p class="footer-tekst">Lyd og lys, der samler.</p>
+        </div>
 
-     <div class="footer-kolonne">
+        <div class="footer-kolonne">
             <h3 class="footer-overskrift">Kundeservice</h3>
             <ul class="footer-links">
                 <li><a href="#">Levering & forsendelse</a></li>
@@ -151,16 +179,19 @@
             </ul>
         </div>
 
-    <div class="footer-kolonne">
-        <h3 class="footer-overskrift">Sociale medier</h3>
-        <ul class="footer-links">
-            <li><a href="#">Pinterest</a></li>
-            <li><a href="#">Instagram</a></li>
-            <li><a href="#">TikTok</a></li>
-        </ul>
-    </div>
+        <div class="footer-kolonne">
+            <h3 class="footer-overskrift">Sociale medier</h3>
+            <ul class="footer-links">
+                <li><a href="#">Pinterest</a></li>
+                <li><a href="#">Instagram</a></li>
+                <li><a href="#">TikTok</a></li>
+            </ul>
         </div>
+    </div>
 
+    <div class="footer-bund">
+        <p>© 2026 LUMINA Audio · Privatlivspolitik · Handelsbetingelser</p>
+    </div>
 </footer>
   
  <script src="script.js"></script>
