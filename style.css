@@ -307,8 +307,6 @@ footer{
     display:block;
     height: 700px;
     object-fit:contain;
-    mask-image: radial-gradient(ellipse closest-side, black 55%, transparent 75%);
-    mix-blend-mode: ligten;
 }
 
 #farver{
@@ -357,6 +355,32 @@ footer{
     display:block;
 }
 
+#koeb-popup{
+    background-color:var(--text-color);
+    color:var(--background);
+    border-radius: 20px;
+    padding: 40px;
+    text-align: center;
+}
+
+#koeb-popup::backdrop{
+    background-color: rgba(0, 0, 0, 0.6);
+}
+
+#koeb.popup[open]{
+    animation: pop 0.3s ease-out;
+}
+
+@keyframes pop{
+    from{
+        opacity: 0;
+        transform: scale(0.8);
+    }
+    to{
+        opacity: 1;
+        transform: scale(1);
+    }
+}
 .dock-fordele{
     color: var(--accent);
     padding-left: 18px;

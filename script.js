@@ -54,3 +54,22 @@ const sektionObserver = new IntersectionObserver(function(entries){
 sektioner.forEach(function(sektion){
   sektionObserver.observe(sektion);
 });
+
+const koebKnap = document.getElementById("koeb-knap");
+const koebPopup = document.getElementById("koeb-popup");
+const lukPopup = document.getElementById("luk-popup");
+
+koebKnap.addEventListener("click", function(event){
+  event.preventDefault();
+  koebPopup.showModal();
+});
+
+lukPopup.addEventListener("click", function(){
+  koebPopup.close()
+});
+
+const shopVidere = document.getElementById("shop-videre");
+
+shopVidere.addEventListener("click", function(){
+  koebPopup.close();
+});
